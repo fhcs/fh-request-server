@@ -5,7 +5,7 @@
 Web Request Server Api для взаимодействия с внутренним RS через брокер сообщений
 
 ## Features
-* php v7.3
+* php v7.4
 * [Laravel v7.*](https://laravel.com/docs/7.x)
 * [vladmeh/rabbitmq-client v3.1+](https://github.com/vladmeh/rabbitmq-client)
 * [vladmeh/xml-utils v3.1.*](https://github.com/vladmeh/xml-utils)
@@ -17,7 +17,7 @@ Web Request Server Api для взаимодействия с внутренни
 | Laravel | Request Server | min PHP |
 |:--------|:---------------|:--------|
 | 6.x     | 1.x            | 7.2     |
-| 7.x     | 2.x            | 7.3     |
+| 7.x     | 2.x            | 7.4     |
 | 8.x     | --             | --      |
 
 ## Installation
