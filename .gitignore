@@ -3,4 +3,6 @@
 /vendor
 yarn-error.log
 .phpunit.result.cache
+.phpunit.cache
 *.lock
+/docs/plans/

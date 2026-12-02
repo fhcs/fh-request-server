@@ -18,12 +18,15 @@ class RequestServerServiceProvider extends ServiceProvider
         );
 
         $this->app->bind(RpcService::class, function () {
-            $rpcClient = new Rpc(['connection' => [
-                'read_write_timeout' => 20.0,
-                'channel_rpc_timeout' => 20.0,
-            ]]);
+            $rpcClient = new Rpc([
+                'connection' => config('request-server.rabbit.connection', []),
+                'rpc' => config('request-server.rabbit.rpc', []),
+            ]);
 
-            return new RpcService($rpcClient);
+            return new RpcService(
+                $rpcClient,
+                config('request-server.rabbit.rpc.idempotent_prefixes', [])
+            );
         });
     }
 
